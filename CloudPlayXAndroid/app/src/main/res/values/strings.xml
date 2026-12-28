@@ -1,0 +1,9 @@
+<resources>
+    <string name="app_name">CLOUDPLAY X</string>
+    <string name="connect_google_drive">Connect Google Drive</string>
+    <string name="connect_terabox">Connect TeraBox</string>
+    <string name="open_mounted_drive">Open Mounted Drive (Files)</string>
+    <string name="no_drive_mounted">No cloud drive mounted</string>
+    <string name="google_connected">Google Drive connected</string>
+    <string name="terabox_connected">TeraBox connected</string>
+</resources>
